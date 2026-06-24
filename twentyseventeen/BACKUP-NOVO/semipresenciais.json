@@ -1,0 +1,1305 @@
+{
+  "spreadsheet_id": "1LdLvAw9yI3b4lNjV4b7NF8xFza3RjrQ6I6DZBQeBaFs",
+  "source_url": "https://docs.google.com/spreadsheets/d/1LdLvAw9yI3b4lNjV4b7NF8xFza3RjrQ6I6DZBQeBaFs/edit?gid=0#gid=0",
+  "exported_at": "2026-06-05T14:44:35.121118+00:00",
+  "course_count": 11,
+  "courses": [
+    {
+      "name": "Licenciatura em Pedagogia",
+      "source_sheets": [
+        "Pedagogia"
+      ],
+      "modules": [
+        {
+          "name": "Educação, Cultura e Sociedade no Mundo Contemporâneo - o papel do educador nas transformações sociais",
+          "knowledge": [
+            "História da Educação",
+            "Introdução à sociologia e cultura da Educação",
+            "Pedagogo: identidade e processo formativo",
+            "Extensão I"
+          ],
+          "code": "LPD26101"
+        },
+        {
+          "name": "Psicologia do Desnevolvimento e da Aprendizagem - competências socioemocionais, neuroeducação e psicopedagogia",
+          "knowledge": [
+            "Psicologia do desenvolvimento e da aprendizagem",
+            "Neuroeducação",
+            "Psicopedagogia",
+            "Extensão II"
+          ],
+          "code": "LPD26102"
+        },
+        {
+          "name": "Comunicação, Linguagem e Alfabetização Múltipla - leitura crítica, letramento digital e multimodal",
+          "knowledge": [
+            "Metodologia do trabalho acadêmico e científico",
+            "Metodologia da alfabetização",
+            "Fundamentos da educação Infantil 1",
+            "Extensão III",
+            "Estágio I"
+          ],
+          "code": "LPD26103"
+        },
+        {
+          "name": "Diversidade, Direitos Humanos e Educação Inclusiva - formação cidadã e práticas de equidade",
+          "knowledge": [
+            "Educação e direitos humanos",
+            "Libras",
+            "Educação inclusiva",
+            "Extensão IV"
+          ],
+          "code": "LPD26104"
+        },
+        {
+          "name": "Didática e Planejamento para o Século XXI - sala de aula como ambiente de inovação",
+          "knowledge": [
+            "Didática Geral",
+            "Metodologia do ensino de artes",
+            "Fundamentos da educação infantil 2",
+            "Extensão V",
+            "Estágio II"
+          ],
+          "code": "LPD26105"
+        },
+        {
+          "name": "Metodologias Ativas e Avaliação por Competência - Sala invertida, gamificação e aprendizagem baseada em projetos",
+          "knowledge": [
+            "Metodologia do ensino de matemática",
+            "Metodologia do ensino de língua portuguesa",
+            "Metodologias ativas de ensino",
+            "Extensão VI"
+          ],
+          "code": "LPD26106"
+        },
+        {
+          "name": "Módulo 7 - Tecnologias Digitais, IA e Educação Híbrida - uso pedagógico da inteligência artivicial e do design instrucional",
+          "knowledge": [
+            "Tecnologias educacionais e mídias culturais",
+            "Metodologia do ensino de história",
+            "Ensino híbrido",
+            "Extensão VII",
+            "Estágio III"
+          ],
+          "code": "LPD26107"
+        },
+        {
+          "name": "Módulo 8 - Experiências de Aprendizagem Inovadoras - desenvolvimento de projeto real de aprendizagem ativa e digital",
+          "knowledge": [
+            "Jogos e movimentos na educação básica",
+            "Metodologia do ensino de ciências da natureza",
+            "Aprendizagem baseada em projetos",
+            "Extensão VIII"
+          ],
+          "code": "LPD26108"
+        },
+        {
+          "name": "Módulo 9 - Gestão Educacional e Cultura Organizacional - o papel do pedagogo na estratégia institucional",
+          "knowledge": [
+            "oordenação pedagógica e gestão escolar",
+            "Cultura e clima organizacional",
+            "Extensão IX",
+            "Estágio IV"
+          ],
+          "code": "LPD26109"
+        },
+        {
+          "name": "Módulo 10 - Andragogia, Mentoria, Educação Corporativa - a aprendizagem de adultos e programas de T&D",
+          "knowledge": [
+            "Educação de jovens e adultos",
+            "Recursos humanos e educação corporativa",
+            "Extensão X"
+          ],
+          "code": "LPD26110"
+        },
+        {
+          "name": "Módulo 11 - Empreendedorismo, Inovação e Economia Criativa - o educador como criador de soluções e negócios de impacto",
+          "knowledge": [
+            "Metodologia do ensino de geografia",
+            "Empreendedorismo e inovação",
+            "Extensão XI",
+            "Estágio V"
+          ],
+          "code": "LPD26111"
+        },
+        {
+          "name": "Módulo 12 - Aprendizagem em Ambientes Organizacionais - desenvolvimento de um plano de T&D aplicado",
+          "knowledge": [
+            "Pedagogia em espaços não-escolares",
+            "Cultura Afro-brasileira, Indígena e das Populações Tradicionais",
+            "Pedagogia empresarial, treinamento e desenvoolvimento",
+            "Extensão XII"
+          ],
+          "code": "LPD26112"
+        },
+        {
+          "name": "Módulo 13 - Políticas Educacionais, Governança e Accountability - compreensão dos sistemas educacionais, indicadores de qualidade, BNCC e regulação",
+          "knowledge": [
+            "Cidadania e responsabilidade social",
+            "Políticas públicas e legislação educacional",
+            "Teoria e prática do currículo",
+            "Extensão XIII",
+            "Estágio VI"
+          ],
+          "code": "LPD26113"
+        },
+        {
+          "name": "Módulo 14 - Avaliação Educacional e Educação Baseada em Evidências - gestão da aprendizagem, rubricas, indicadores de desempenho, uso de dados educacionais e dashboard",
+          "knowledge": [
+            "Avaliação educacional",
+            "Indicadores educacionais",
+            "Educação baseada em evidências",
+            "Extensão XIV"
+          ],
+          "code": "LPD26114"
+        },
+        {
+          "name": "Módulo 15 - Design Instrucional Avançado e Cultura da Inovação - construção de experiências de aprendizagem, prototipagem de cursos e produtos educacionais, uso de IA e design thinking",
+          "knowledge": [
+            "Produção de materiais didáticos",
+            "Seminário de Pesquisa em educação I",
+            "Mídia e Educação",
+            "Extensão XV",
+            "Estágio VII"
+          ],
+          "code": "LPD26115"
+        },
+        {
+          "name": "Módulo 16 - Liderança e Transformação em Ambientes Educativos - desenvolvimento de liderança pedagógica, gestão de equipes, comunicação assertiva, cultura de inovação e sustentabilidade",
+          "knowledge": [
+            "Seminário de pesquisa em educação II",
+            "Coordenação e supervisão pedagógica",
+            "Gestão de equipes",
+            "Extensão XVI"
+          ],
+          "code": "LPD26116"
+        }
+      ]
+    },
+    {
+      "name": "Licenciatura em Educação Física",
+      "source_sheets": [
+        "EDF Licenciatura"
+      ],
+      "modules": [
+        {
+          "name": "Módulo inicial",
+          "knowledge": [
+            "Corpo e Sociedade",
+            "Cultura, Gênero e Etnia",
+            "Educação Física e Corporeidade",
+            "Extensão I"
+          ]
+        },
+        {
+          "name": "Aprendizagem e Desenvolvimento Motor",
+          "knowledge": [
+            "Maturação Biológica",
+            "Desenvolvimento Humano",
+            "Exercício Física e Habilidades Motoras",
+            "Extensão II"
+          ],
+          "code": "LED26102"
+        },
+        {
+          "name": "Bases Científicas",
+          "knowledge": [
+            "Metodologia do Trabalho Acadêmico",
+            "Leitura e Produção de Texto",
+            "Bioestatística",
+            "Extensão III"
+          ],
+          "code": "LED26103"
+        },
+        {
+          "name": "Educação Física - História, Cultura e Evolução",
+          "knowledge": [
+            "História da Educação Física",
+            "Cultura Corporal da Ginástica",
+            "Fundamentos Teóricos dos Jogos",
+            "Extensão IV"
+          ],
+          "code": "LED26104"
+        },
+        {
+          "name": "As funções do Corpo que se Move",
+          "knowledge": [
+            "Anatomia do Sistema Locomotor",
+            "Morfofisiologia",
+            "Biomecânica",
+            "Extensão V"
+          ],
+          "code": "LED26105"
+        },
+        {
+          "name": "Avaliar para Aplicar",
+          "knowledge": [
+            "Medidas e Avaliação em Educação Física",
+            "Fisiologia do Exercício",
+            "Metodologias do Ensino da Educação Física",
+            "Extensão VI"
+          ],
+          "code": "LED26106"
+        },
+        {
+          "name": "Esportes de Campo e Quadra",
+          "knowledge": [
+            "Esportes de Invasão",
+            "Esportes de Rede e Raquete",
+            "Esportes de Marca e Expressão",
+            "Extensão VII"
+          ],
+          "code": "LED26107"
+        },
+        {
+          "name": "Lutas, Danças e Ginásticas",
+          "knowledge": [
+            "Esportes de Combate",
+            "Dança e Folclore",
+            "Esportes Técnico-Combinatórios",
+            "Extensão VIII"
+          ],
+          "code": "LED26108"
+        },
+        {
+          "name": "Currículo e Pedagogia da Educação Física",
+          "knowledge": [
+            "Currículo em Educação Física",
+            "Pedagogia da Educação Física",
+            "Base Nacional Curricular Comum",
+            "Estágio I",
+            "Extensão IX"
+          ],
+          "code": "LED26109"
+        },
+        {
+          "name": "A Educação Física Escolar na Educação Infantil",
+          "knowledge": [
+            "Estrutura da Educação Física na Educação Infantil",
+            "Planjemanto Pedagógico na Educação Física da Educação Infantil",
+            "Conhecimento III",
+            "Estágio II",
+            "Extensão X"
+          ],
+          "code": "LED26110"
+        },
+        {
+          "name": "Avaliação Pedagógica na Educação Física",
+          "knowledge": [
+            "Avaliação Educacional e da Aprendizagem",
+            "Atividades Físicas Emergentes e Escola",
+            "Educação Física Escolar Adaptada",
+            "Estágio III",
+            "Extensão XI"
+          ],
+          "code": "LED2611"
+        },
+        {
+          "name": "A Educação Física no Ensino Fundamental",
+          "knowledge": [
+            "Estrutura da Educação Física no Ensino Fundamental",
+            "Planjemanto Pedagógico na Educação Física do Ensino Fundamental",
+            "Tecnologias Educacionais",
+            "Estágio IV",
+            "Extensão XII"
+          ],
+          "code": "LED26112"
+        },
+        {
+          "name": "Atendimento Emergencial e Libras na Educação Física Escolar",
+          "knowledge": [
+            "Prevenção de Acidentes na Educação Física Escolar",
+            "Primeiros Socorros na Escola",
+            "Libras",
+            "Estágio V",
+            "Extensão XIII"
+          ],
+          "code": "LED26113"
+        },
+        {
+          "name": "A Educação Física no Ensino Médio",
+          "knowledge": [
+            "Estrutura da Educação Física no Ensino Médio",
+            "Planjemanto Pedagógico na Educação Física do Ensino Médio",
+            "Esportes Escolares Não Convencionais",
+            "Estágio VI",
+            "Extensão XIV"
+          ],
+          "code": "LED26114"
+        },
+        {
+          "name": "Gestão Educacional",
+          "knowledge": [
+            "Empreendedorismo",
+            "Conceitos de Gestão Escolar",
+            "Trabalho de Conclusão de Curso I",
+            "Estágio VII",
+            "Extensão XV"
+          ],
+          "code": "LED26115"
+        },
+        {
+          "name": "A Educação Física no Ensino de Jovens e Adultos",
+          "knowledge": [
+            "Estrutura da Educação Física na Educação de Jovens e Adultos",
+            "Andragogia",
+            "Trabalho de Conclusão de Curso II",
+            "Estágio VII",
+            "Extensão XVI",
+            "Atividades Complementares"
+          ],
+          "code": "LED26116"
+        }
+      ]
+    },
+    {
+      "name": "Bacharelado em Educação Física",
+      "source_sheets": [
+        "EDF Bacharelado"
+      ],
+      "modules": [
+        {
+          "name": "Módulo inicial",
+          "knowledge": [
+            "Corpo e Sociedade",
+            "Cultura, Gênero e Etnia",
+            "Educação Física e Corporeidade",
+            "Extensão I"
+          ]
+        },
+        {
+          "name": "Aprendizagem e Desenvolvimento Motor",
+          "knowledge": [
+            "Maturação Biológica",
+            "Desenvolvimento Humano",
+            "Exercício Física e Habilidades Motoras",
+            "Extensão II"
+          ],
+          "code": "BED26102"
+        },
+        {
+          "name": "Bases Científicas",
+          "knowledge": [
+            "Metodologia do Trabalho Acadêmico",
+            "Leitura e Produção de Texto",
+            "Bioestatística",
+            "Extensão III"
+          ],
+          "code": "BED26103"
+        },
+        {
+          "name": "Educação Física - História, Cultura e Evolução",
+          "knowledge": [
+            "História da Educação Física",
+            "Cultura Corporal da Ginástica",
+            "Fundamentos Teóricos dos Jogos",
+            "Extensão IV"
+          ],
+          "code": "BED26104"
+        },
+        {
+          "name": "As funções do Corpo que se Move",
+          "knowledge": [
+            "Anatomia do Sistema Locomotor",
+            "Morfofisiologia",
+            "Biomecânica",
+            "Extensão V"
+          ],
+          "code": "BED26105"
+        },
+        {
+          "name": "Avaliar para Aplicar",
+          "knowledge": [
+            "Medidas e Avaliação em Educação Física",
+            "Fisiologia do Exercício",
+            "Metodologias do Ensino da Educação Física",
+            "Extensão VI"
+          ],
+          "code": "BED26106"
+        },
+        {
+          "name": "Esportes de Campo e Quadra",
+          "knowledge": [
+            "Esportes de Invasão",
+            "Esportes de Rede e Raquete",
+            "Esportes de Marca e Expressão",
+            "Extensão VII"
+          ],
+          "code": "BED26107"
+        },
+        {
+          "name": "Lutas, Danças e Ginásticas",
+          "knowledge": [
+            "Esportes de Combate",
+            "Dança e Folclore",
+            "Esportes Técnico-Combinatórios",
+            "Extensão VIII"
+          ],
+          "code": "BED26108"
+        },
+        {
+          "name": "Treinamento: Fitness, Saúde e Alto Rendimento",
+          "knowledge": [
+            "Metodologia do Treinamento Esportivo",
+            "Treinamento Físico para Grupos Especiais",
+            "Aspectos do Treinamento Funcional",
+            "Estágio I",
+            "Extensão IX"
+          ],
+          "code": "BED26109"
+        },
+        {
+          "name": "Treinamento de Força e Práticas Coletivas",
+          "knowledge": [
+            "Metodologia do Treinamento de Força",
+            "Atividades Físicas Coletivas",
+            "Treinamento Concorrente",
+            "Estágio II",
+            "Extensão X"
+          ],
+          "code": "BED26110"
+        },
+        {
+          "name": "Performance Humana",
+          "knowledge": [
+            "Medidas e Avaliação da Performance Humana",
+            "Tecnologias para o Esporte e Saúde",
+            "Controle de Carga e Monitoramento",
+            "Estágio III",
+            "Extensão XI"
+          ],
+          "code": "BED26111"
+        },
+        {
+          "name": "Projetos Sociais e Terceiro Setor",
+          "knowledge": [
+            "Lei de Incentivo ao Esporte",
+            "Gerenciamento de Projetos Sociais Esportivos",
+            "Políticas Públicas de Esporte e Lazer",
+            "Estágio IV",
+            "Extensão XII"
+          ],
+          "code": "BED26112"
+        },
+        {
+          "name": "Promovendo a Saúde",
+          "knowledge": [
+            "Atividade Física e Promoação à Saúde",
+            "Educação Física e SUS",
+            "Suporte Básico para Vida",
+            "Estágio V",
+            "Extensão XIII"
+          ],
+          "code": "BED26113"
+        },
+        {
+          "name": "Práticas Corporais Emergentes",
+          "knowledge": [
+            "Esportes na Natureza",
+            "Esportes Radicais Urbanos",
+            "Exergames",
+            "Estágio VI",
+            "Extensão XIV"
+          ],
+          "code": "BED26114"
+        },
+        {
+          "name": "Olimpismo e Educação Física Adaptada",
+          "knowledge": [
+            "Olimpismo e Movimento Olímpico",
+            "Esportes Olímpicos e Paralímpicos",
+            "Trabalho de Conclusão de Curso I",
+            "Estágio VII",
+            "Extensão X"
+          ],
+          "code": "BED26115"
+        },
+        {
+          "name": "Gestão e Inovação em Educação Física",
+          "knowledge": [
+            "Empreendedorismo e Inovação na Educação Física",
+            "Design Thinking em Educação Física",
+            "Trabalho de Conclusão de Curso II",
+            "Estágio VIII",
+            "Extensão XVI",
+            "Atividades Complementares"
+          ],
+          "code": "BED26116"
+        }
+      ]
+    },
+    {
+      "name": "Bacharelado em Engenharia de Produção",
+      "source_sheets": [
+        "Engenharia de produção"
+      ],
+      "modules": [
+        {
+          "name": "Módulo inicial",
+          "knowledge": [
+            "Matemática Aplicada",
+            "Física Aplicada",
+            "Representação Gráfica de Processos",
+            "Extensão I"
+          ]
+        },
+        {
+          "name": "Pensamento Lógico",
+          "knowledge": [
+            "Modelagem de Processos",
+            "Pensamento Lógico",
+            "Apoio à Decisão",
+            "Extensão II"
+          ],
+          "code": "EPR26102"
+        },
+        {
+          "name": "Dados",
+          "knowledge": [
+            "Análise de Dados",
+            "Engenharia Econômica",
+            "Estatística e Probabilidade",
+            "Extensão III"
+          ]
+        },
+        {
+          "name": "Visão Sistêmica",
+          "knowledge": [
+            "Engenharia de Processos",
+            "Visão Sistêmica de Organizações",
+            "Estudos Socioantropológicos",
+            "Extensão IV"
+          ]
+        },
+        {
+          "name": "Processos Produtivos",
+          "knowledge": [
+            "Processos Produtivos",
+            "Química Aplicada a Materiais e Processos",
+            "Representação Gráfica",
+            "Extensão V"
+          ]
+        },
+        {
+          "name": "Qualidade",
+          "knowledge": [
+            "Engenharia da Qualidade",
+            "Manufatura Enxuta",
+            "Álgebra Linear e Vetores",
+            "Extensão VI"
+          ]
+        },
+        {
+          "name": "Custos",
+          "knowledge": [
+            "Engenharia de Custos",
+            "Pesquisa Operacional",
+            "Matemática Diferencial",
+            "Extensão VII"
+          ]
+        },
+        {
+          "name": "Produtividade",
+          "knowledge": [
+            "Planejamento e Controle da Produção",
+            "Gestão Empresarial",
+            "Análise de Sistemas Mecânicos",
+            "Extensão VIII"
+          ]
+        },
+        {
+          "name": "Integração de Sistemas",
+          "knowledge": [
+            "Projeto de Fábrica e Layout",
+            "Gestão da Cadeia de Suprimentos",
+            "Sistemas Elétricos",
+            "Extensão IX"
+          ]
+        },
+        {
+          "name": "Apoio à Descisão",
+          "knowledge": [
+            "Gestão de Riscos e Tomada de Decisão",
+            "Tecnologia da Informação e Sistemas de Produção",
+            "Cálculo Integral para Modelagem e Decisão",
+            "Extensão X"
+          ]
+        },
+        {
+          "name": "Simulação",
+          "knowledge": [
+            "Modelagem e Simulação",
+            "Fenômenos Físicos e de Transporte",
+            "Algoritmos e Programação",
+            "Extensão XI"
+          ]
+        },
+        {
+          "name": "Tecnologias",
+          "knowledge": [
+            "Tecnologias da Indústria 4.0",
+            "Ciência e Tecnologia dos Materiais",
+            "Automação e Robótica",
+            "Extensão XII"
+          ]
+        },
+        {
+          "name": "Gestão de Operações",
+          "knowledge": [
+            "Fundamentos da Logística",
+            "Manutenção Industrial",
+            "Equações Diferencias na Gestão de Operações",
+            "Extensão XIII"
+          ]
+        },
+        {
+          "name": "Gestão de Pessoas",
+          "knowledge": [
+            "Gestão de Pessoas",
+            "Higiene e Segurança do Trabalho",
+            "Ergonomia",
+            "Extensão XIV",
+            "Ética e Legislação Profissional"
+          ]
+        },
+        {
+          "name": "Sustentabilidade",
+          "knowledge": [
+            "Sistemas Energéticos e Eficiência",
+            "Cidadania e Responsabilidade Social",
+            "Sustentabilidade Ambiental",
+            "Extensão XV",
+            "Estágio Supervisionado"
+          ]
+        },
+        {
+          "name": "Liderança",
+          "knowledge": [
+            "Governança e Transformação Organizacional",
+            "Liderança e Negociação",
+            "Compliance na Engenharia de Produção",
+            "Extensão XVI",
+            "Estágio Supervisionado"
+          ]
+        },
+        {
+          "name": "Estratégia",
+          "knowledge": [
+            "Estratégia Empresarial",
+            "Planejamento Estratégico",
+            "Modelos de Otimização e Complexidade",
+            "Extensão XVII",
+            "Estágio Supervisionado"
+          ]
+        },
+        {
+          "name": "Inovação",
+          "knowledge": [
+            "Startups, Inovação e Métodos Ágeis",
+            "Propriedade Intelectual e Patentes",
+            "Empreendedorismo e Inovação",
+            "Extensão XVIII",
+            "Estágio Supervisionado"
+          ]
+        },
+        {
+          "name": "Projetos Integradores",
+          "knowledge": [
+            "Projeto de Pesquisa em Engenharia da Produção",
+            "Ferramentas Computacionais Avançadas",
+            "Sistemas Físicos Integrados",
+            "Extensão XIX",
+            "Estágio Supervisionado"
+          ]
+        },
+        {
+          "name": "Integração Profissional",
+          "knowledge": [
+            "Metodologia Científica e Tecnológica",
+            "Ética e Legislação Profissional",
+            "Projeto Final em Engenharia de Produção",
+            "Extensão XX",
+            "Estágio Supervisionado",
+            "Atividades Complementares (Presencial)",
+            "Presencial + Ativ Comp.",
+            "EAD"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bacharelado em Serviço Social",
+      "source_sheets": [
+        "Serviço social"
+      ],
+      "modules": [
+        {
+          "name": "Modernidade, Industrialização e Origem da Questão Social",
+          "knowledge": [
+            "Formação Sócio Histórica do Brasil",
+            "Leitura e Produção de Texto",
+            "Metodologia do Trabalho Científico",
+            "Extensão I"
+          ],
+          "code": "SSO26101"
+        },
+        {
+          "name": "Estado, Política Social e Modelos de Proteção",
+          "knowledge": [
+            "Ciência Política e Teoria Geral do Estado",
+            "Economia Política",
+            "Seguridade Social",
+            "Extensão II"
+          ],
+          "code": "SSO26102"
+        },
+        {
+          "name": "Configuração da Assistência Social e Ação Filantrópica",
+          "knowledge": [
+            "Trabalho, Questão Social e Serviço Social no Brasil",
+            "Política Social I",
+            "Introdução ao Serviço Social",
+            "Extensão III"
+          ],
+          "code": "SSO26103"
+        },
+        {
+          "name": "Gênese e Profissionalização do Serviço Social",
+          "knowledge": [
+            "Ética Profissional e Regulamentação do Serviço Social",
+            "Fundamentos Históricos, Teóricos, Metodológicos do Serviço Social I (Conservadorismo)",
+            "Acumulação Capitalista",
+            "Extensão IV"
+          ],
+          "code": "SSO26104"
+        },
+        {
+          "name": "Evolução Histórica da Política Social",
+          "knowledge": [
+            "Fundamentos históricos, teóricos, metodológicos do Serviço Social II (Renovação do Serviço Social)",
+            "Política Social II",
+            "Instituições Sociais e Trabalho Profissional",
+            "Extensão V"
+          ],
+          "code": "SSO26105"
+        },
+        {
+          "name": "Reformas do Estado e Reconfigurações da Proteção Social",
+          "knowledge": [
+            "Governança e gestão da proteção social",
+            "Responsabilidade social e desenvolvimento sustentável",
+            "Direito e Legislação Social",
+            "Extensão VI"
+          ],
+          "code": "SSO26106"
+        },
+        {
+          "name": "Responsabilidade Social Pública, Corporativa e Societária",
+          "knowledge": [
+            "Fundamentos históricos, teóricos, metodológicos do Serviço Social III (Contemporaneidade)",
+            "Processo de trabalho e Serviço Social",
+            "Estado, classe e movimentos sociais",
+            "Extensão VII"
+          ],
+          "code": "SSO26107"
+        },
+        {
+          "name": "Papel e Desafios Contemporâneos do Assistente Social",
+          "knowledge": [
+            "Dinâmicas familiares e Serviço Social",
+            "Temas transversais ao Serviço Social",
+            "Psicologia social",
+            "Extensão VIII"
+          ],
+          "code": "SSO26108"
+        },
+        {
+          "name": "Sustentabilidade, Território e Desenvolvimento Social",
+          "knowledge": [
+            "Estágio Supervisionado em Serviço Social I",
+            "Serviço Social questão urbana e questão rural",
+            "Antropologia Cultural",
+            "Extensão IX"
+          ],
+          "code": "SSO26109"
+        },
+        {
+          "name": "Instrumentais do Serviço Social e Práticas de Intervenção",
+          "knowledge": [
+            "Estágio Supervisionado em Serviço Social II",
+            "Elaboração de texto técnico",
+            "Instrumentalidade e Serviço Social",
+            "Extensão X"
+          ],
+          "code": "SSO26110"
+        },
+        {
+          "name": "Instrumentos Avançados do Serviço Social e Tecnologias Aplicadas à Intervenção",
+          "knowledge": [
+            "Estágio Supervisionado em Serviço Social III",
+            "Gestão de dados e registros em Serviço Social",
+            "Oficina de prática profissional (Uso de instrumentos profissionais)",
+            "Extensão XI"
+          ],
+          "code": "SSO26111"
+        },
+        {
+          "name": "Sustentabilidade, Território e Avaliação de Impactos Socioambientais",
+          "knowledge": [
+            "Estágio Supervisionado em Serviço Social IV",
+            "Análise de Indicadores Sociais",
+            "Análise Territorial e Diagnóstico Socioambiental",
+            "Extensão XII"
+          ],
+          "code": "SSO26112"
+        },
+        {
+          "name": "Gestão Social e Governança - Conceitos e Aplicações Institucionais",
+          "knowledge": [
+            "Estágio em Supervisionado em Serviço Social V",
+            "Administração e planejamento de programas e projetos sociais",
+            "Comunicação, mediação e linguagem no trabalho do/a assistente social",
+            "Extensão XIII"
+          ],
+          "code": "SSO26113"
+        },
+        {
+          "name": "Captação de Recursos e Sustentabilidade Econômica de Projetos Sociais",
+          "knowledge": [
+            "Estágio em Supervisionado em Serviço Social VI",
+            "Captação de Recursos e Sustentabilidade Econômica de Projetos Sociais",
+            "Pesquisa em Serviço Social (Projeto de pesquisa)",
+            "Extensão XIV"
+          ],
+          "code": "SSO26114"
+        },
+        {
+          "name": "Legislação de Incentivo Fiscal e Parcerias com o Poder Público",
+          "knowledge": [
+            "TCC em Serviço Social I",
+            "Elaboração, Gestão e Avaliação de Projetos Sociais",
+            "Orçamento Público, contabilidade aplicada e normas de conformidade",
+            "Extensão XV"
+          ],
+          "code": "SSO26115"
+        },
+        {
+          "name": "Gestão de Programas Socioeducativos e Práticas de Responsabilidade Social no Contexto Organizacional",
+          "knowledge": [
+            "TCC em Serviço Social II",
+            "Diversidade na sociabilidade capitalista",
+            "Saúde, segurança e qualidade de vida no trabalho",
+            "Extensão XVI",
+            "Débito"
+          ],
+          "code": "SSO26116"
+        },
+        {
+          "name": "Módulos",
+          "knowledge": [
+            "Estágio Supervisionado",
+            "Atividade Complementar",
+            "Extensão",
+            "Assíncrono",
+            "Presencial"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fono",
+      "source_sheets": [
+        "Fono"
+      ],
+      "modules": [
+        {
+          "name": "Módulo inicial",
+          "knowledge": [
+            "Biologia celular e molecular",
+            "Histologia e Embriologia",
+            "Genética Básica",
+            "Anatomia do sistema locomotor",
+            "Leitura e Produção de Textos",
+            "EXTENSÃO I"
+          ]
+        },
+        {
+          "name": "SAÚDE E HOMEOSTASE",
+          "knowledge": [
+            "Bioquímica",
+            "Biofísica",
+            "Anatomia dos sistemas",
+            "Fisiologia Humana",
+            "Metodologia do trabalho acadêmico e científico",
+            "EXTENSÃO II"
+          ]
+        },
+        {
+          "name": "CIÊNCIAS SOCIAIS E HUMANAS E BASES ESTRUTURANTES DA FONOAUDIOLOGIA",
+          "knowledge": [
+            "Bases Estruturantes da Fonoaudiologia",
+            "Anatomia de cabeça e pescoço",
+            "Psicologia Geral e do Desenvolvimento",
+            "Ética e Fonoaudiologia",
+            "Políticas de Saúde com ênfase no SUS",
+            "EXTENSÃO III"
+          ]
+        },
+        {
+          "name": "AVALIAÇÃO E INTERVENÇÃO FONOAUDIOLÓGICA EM VOZ E MOTRICIDADE OROFACIAL",
+          "knowledge": [
+            "Alterações e Transtornos na Motricidade Orofacial e Voz",
+            "Fononcologia - Avaliação e intervenção de Motricidade Orofacial e Voz",
+            "Aprimoramento da Comunicação Oral",
+            "Voz Artística",
+            "Fonoaudiologia Forense e Inteligência Artificial (IA)",
+            "Estágio supervionado em Voz e Motricidade Orofacial",
+            "EXTENSÃO IV"
+          ]
+        },
+        {
+          "name": "AVALIAÇÃO E INTERVENÇÃO FONOAUDIOLÓGICA EM DISFAGIA E FONOAUDIOLOGIA HOSPITALAR",
+          "knowledge": [
+            "Disfagias Mecânicas",
+            "Disfagias Neurogênicas",
+            "Fonoaudiologia em Neonatologia",
+            "Fonoaudiologia Gerontológica",
+            "Fonoaudiologia Hospitalar",
+            "Estágio supervisionado em Disfagia e Fonoaudiologia Hospitalar",
+            "EXTENSÃO V"
+          ]
+        },
+        {
+          "name": "AVALIAÇÃO E INTERVENÇÃO FONOAUDIOLÓGICA EM LINGUAGEM",
+          "knowledge": [
+            "Linguagem na Neuropediatria",
+            "Linguagem em múltiplas abordagens no TEA",
+            "Psicomotricidade",
+            "Alterações e Transtornos da linguagem escrita",
+            "Transtornos de linguagem adquiridos no adulto e no idoso",
+            "Fluência: avaliação e tratamento",
+            "Estágio supervisionado em Linguagem",
+            "EXTENSÃO VI"
+          ]
+        },
+        {
+          "name": "AVALIAÇÃO E INTERVENÇÃO FONOAUDIOLÓGICA EM AUDIOLOGIA",
+          "knowledge": [
+            "Audiologia Clínica",
+            "Audiologia Infantil",
+            "Audiologia Ocupacional",
+            "Prótese Auditiva - Seleção e Adaptação de AASI",
+            "Iniciação e Orientação TCC",
+            "Estágio supervionado em Audiologia"
+          ]
+        },
+        {
+          "name": "FONOAUDIOLOGIA NA SAÚDE COLETIVA, ESTÁGIO e TCC",
+          "knowledge": [
+            "Saúde Coletiva",
+            "Bioestatístiva e Epidemiologia",
+            "Estágio supervisionado em saúde Coletiva",
+            "Trabalho de Conclusão de Curso (TCC)",
+            "Estágio supervionado em Fonaudiologia Geral"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Med Vet",
+      "source_sheets": [
+        "Med Vet"
+      ],
+      "modules": [
+        {
+          "name": "Módulo I - Fundamentos da Biologia e Morfologia Veterinária",
+          "knowledge": [
+            "Anatomia Veterinária Estrutural",
+            "Citologia e Histologia Básica",
+            "Embriologia Veterinária",
+            "Genética Veterinária",
+            "Ética e Bem-estar Animal",
+            "Metodologia de Pesquisa",
+            "Ética, Bem-Estar e o Papel do Médico Veterinário na Sociedade (Extensão )"
+          ],
+          "code": "BMV0101"
+        },
+        {
+          "name": "Módulo II - Bases Morfofuncionais e Imunobiológicas na Saúde Animal",
+          "knowledge": [
+            "Anatomia dos Sistemas Animais",
+            "Histologia Aplicada",
+            "Imunologia Veterinária",
+            "Bioquímica Veterinária",
+            "Da Molécula ao Movimento: Desvendando a Saúde Animal (Extensão)"
+          ],
+          "code": "BMV0201"
+        }
+      ]
+    },
+    {
+      "name": "Odonto",
+      "source_sheets": [
+        "Odonto"
+      ],
+      "modules": [
+        {
+          "name": "Módulo inicial",
+          "knowledge": [
+            "Bases Celular, Molecular e Bioquímica dos Sistemas Biológicos",
+            "Morfofisiologia dos Tecidos Humanos",
+            "Formação do Cirurgião-Dentista",
+            "Sistema Único de Saúde (SUS)",
+            "Universidade – Ensino, Pesquisa e Extensão e o Conhecimento Científico",
+            "Cidadania e Responsabilidade Socioambiental",
+            "Extensão I"
+          ]
+        },
+        {
+          "name": "MÓDULO II - MECANISMOS MORFOFISIOLÓGICOS DA ODONTOLOGIA",
+          "knowledge": [
+            "Mecanismos de Agressão e Defesa Orgânica",
+            "Anatomia Orofacial",
+            "Morfofisiologia dos Sistemas Orgânicos",
+            "Anatomia e Escultura Dentárias",
+            "Extensão II",
+            "Gestão e Orientação Profissionais"
+          ]
+        },
+        {
+          "name": "MÓDULO III - DIAGNÓSTICO E SAÚDE COLETIVA",
+          "knowledge": [
+            "Bases e Técnicas Diagnósticas em clínica Odontológica",
+            "Saúde Coletiva e da Família",
+            "Bases Terapêuticas da Clínica Odontológica",
+            "Clínica de Promoção de Saúde – Saúde Coletiva e da Família",
+            "Estágio Supervisionado I - Estratégia Saúde da Família (ESF)",
+            "Extensão III"
+          ]
+        },
+        {
+          "name": "MÓDULO IV - ATENÇÃO BÁSICA À SAÚDE BUCAL E PRÁTICAS ODONTOLÓGICAS",
+          "knowledge": [
+            "Estudos Socioantropológicos",
+            "Gestão e Orientação Profissionais",
+            "Laboratório de Habilidades Básicas da Reabilitação Oral",
+            "Laboratório de Habilidades em Prática Básica - Pré-Clínica",
+            "Libras",
+            "Estágio Supervisionado II - Atenção Primária à Saúde (APS)",
+            "Extensão IV"
+          ]
+        },
+        {
+          "name": "MÓDULO V - ATENÇÃO ESPECÍFICA EM SAÚDE BUCAL E PROCEDIMENTOS DE BAIXA COMPLEXIDADE",
+          "knowledge": [
+            "Clínica de Diagnóstico e Referência",
+            "Clínica Integrada I - Prática Básica",
+            "Clínica Integrada II - Bases da Reabilitação Oral",
+            "Propedêutica e Clínica de Cirurgia Oral",
+            "Estágio Supervisionado III - Procedimentos de Baixa Complexidade",
+            "Extensão V"
+          ]
+        },
+        {
+          "name": "MÓDULO VI - REABILITAÇÃO ORAL E PROCEDIMENTOS DE MÉDIA COMPLEXIDADE",
+          "knowledge": [
+            "Clínica de Reabilitação Oral - Prótese Fixa",
+            "Prática Clínica em Cirurgia",
+            "Oclusão e disfunções temporo mandibulares",
+            "Estágio Supervisionado IV - Procedimentos de Média Complexidade",
+            "Extensão VI"
+          ]
+        },
+        {
+          "name": "MÓDULO VII - REABILITAÇÃO ORAL E PROCEDIMENTOS PREVENTIVOS",
+          "knowledge": [
+            "Clínica Integrada III- Reabilitação Oral",
+            "Clínica de Ortodontia - Cuidados Preventivos e Curativos",
+            "Clínica de Odontopediatria - Cuidados Preventivos e Curativos",
+            "Estágio Supervisionado V – Adultos e Idosos (Procedimentos de Média e Alta Complexidade)",
+            "Extensão VII"
+          ]
+        },
+        {
+          "name": "MÓDULO VIII - REABILITAÇÃO ORAL E ATENÇÃO AOS PACIENTES ESPECIAIS",
+          "knowledge": [
+            "Clínica Integrada IV-Odontopediatria e Ortodontia - Cuidad Prev, Int e Curativos",
+            "Cuidados Clínicos Aos Pacientes com Necessidades Especiais",
+            "Estágio Supervisionado VI – Multiprofissional/Hospitalar",
+            "Extensão VIII"
+          ]
+        },
+        {
+          "name": "MÓDULO IX - REABILITAÇÃO ORAL E ATENÇÃO À CRIAÇÃO E ADULTO/IDOSO",
+          "knowledge": [
+            "TCC",
+            "Clínica Integrada V- Reabilitação Oral",
+            "Estágio Supervisionado VII – Adultos e Idosos (Procedimentos de Alta Complexidade)",
+            "Estágio Supervisionado VIII – Crianças e Adolescentes",
+            "ODONTOLOGIA"
+          ]
+        },
+        {
+          "name": "MÓDULO I - CIÊNCIAS DA SAÚDE E A FORMAÇÃO DO CIRURGIÃO-DENTISTA NA SOCIEDADE",
+          "knowledge": [
+            "Bases Celular, Molecular e Bioquímica dos Sistemas Biológicos",
+            "Morfofisiologia dos Tecidos Humanos",
+            "Formação do Cirurgião-Dentista",
+            "Sistema Único de Saúde (SUS)",
+            "Universidade – Ensino, Pesquisa e Extensão e o Conhecimento Científico",
+            "Estudos Socioantropológicos",
+            "Cidadania e Responsabilidade Socioambiental",
+            "Extensão I"
+          ]
+        },
+        {
+          "name": "MÓDULO VIII - REABILITAÇÃO ORAL E ATENÇÃO ÀS CRIANÇAS E ADOLESCENTES",
+          "knowledge": [
+            "Clínica Integrada III- Reabilitação Oral",
+            "Clínica Integrada IV-Odontopediatria e Ortodontia - Cuidad Prev, Int e Curativos",
+            "Estágio Supervisionado VI – Crianças e Adolescentes",
+            "Extensão VIII"
+          ]
+        },
+        {
+          "name": "MÓDULO IX - REABILITAÇÃO ORAL E ATENÇÃO AO PACIENTE COM NECESSIDADES ESPECIAIS",
+          "knowledge": [
+            "Cuidados Clínicos aos Pacientes com Necessidades Especiais",
+            "Estágio Supervisionado VII – Multiprofissional/Hospitalar"
+          ]
+        },
+        {
+          "name": "MÓDULO X - REABILITAÇÃO ORAL E ATENÇÃO AO PACIENTE E ADULTO/IDOSO",
+          "knowledge": [
+            "TCC",
+            "Clínica Integrada V - Reabilitação Oral",
+            "Estágio Supervisionado VIII – Adultos e Idosos (Procedimentos de Alta Complexidade)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Terapia Ocupacional",
+      "source_sheets": [
+        "Terapia Ocupacional"
+      ],
+      "modules": [
+        {
+          "name": "Módulo inicial",
+          "knowledge": [
+            "Bases filosóficas e antropológicas em saúde",
+            "Cidadania e responsabilidade social",
+            "Equipe multiprofissional e humanização: cultura, gênero, etnia e vulnerabilidade",
+            "Psicologia em saúde",
+            "Políticas de Saúde com ênfase no SUS",
+            "Legislação, bioética e ética profissional",
+            "EXTENSÃO - Ambientação da extensão na saúde"
+          ]
+        },
+        {
+          "name": "ORIGEM DA VIDA",
+          "knowledge": [
+            "Biologia celular e molecular",
+            "Histologia e Embriologia",
+            "Genética Básica",
+            "Anatomia do sistema locomotor",
+            "Leitura e Produção de Textos",
+            "EXTENSÃO -Construindo Conhecimento com Maquetes"
+          ]
+        },
+        {
+          "name": "SAÚDE E HOMEOSTASE",
+          "knowledge": [
+            "Bioquímica",
+            "Biofísica",
+            "Anatomia dos sistemas",
+            "Fisiologia Humana",
+            "Metodologia do trabalho acadêmico e científico",
+            "EXTENSÃO -Criatividade e Aprendizado com Jogos Educativos"
+          ]
+        },
+        {
+          "name": "MANEJO CLÍNICO E CIÊNCIA DO MOVIENTO",
+          "knowledge": [
+            "Fisiopatologia",
+            "Bases Farmacológicas",
+            "Avaliação e Intervenção Terapêutica",
+            "Suporte Básico de Vida",
+            "Interpretação de Sinais Biomédicos",
+            "Análise de Atividades e Ocupações",
+            "Cinesiologia",
+            "Anatomia Palpatória",
+            "NEUROCIÊNCIAS PARA TERAPIA OCUPACIONAL",
+            "Órtese e Prótese",
+            "EXTENSÃO -Saúde e Funcionalidade na Terceira Idade"
+          ]
+        },
+        {
+          "name": "Terapia Ocupacional na Infância e Adolescência:",
+          "knowledge": [
+            "Atividade e Desempenho Ocupacional na infância",
+            "DESENVOLVIMENTO INFANTIL - NEUROLOGIA",
+            "​PROCESSO DE TERAPIA OCUPACIONAL NAS ALTERAÇÕES DE DESENVOLVIMENTO E CONTEXTOS ESCOLARES",
+            "PLANEJAMENTO E GESTÃO EM TERAPIA OCUPACIONAL",
+            "PSICOPATOLOGIA DOS TRANSTORNOS MENTAIS E DO COMPORTAMENTO",
+            "ATIVIDADES E RECURSOS TERAPEUTICOS TECNOLÓGICOS",
+            "EXTENSÃO - Análise e Educação Biomecânica",
+            "Estágio Supervisionado na saúde da criança, neonato e adolescente"
+          ]
+        },
+        {
+          "name": "Terapia Ocupacional no Adulto jovem:",
+          "knowledge": [
+            "ATIVIDADES DE VIDA DIÁRIA E ATIVIDADES INSTRUMENTAIS DE VIDA DIÁRIA",
+            "PROCESSO DE TERAPIA OCUPACIONAL EM SAÚDE FUNCIONAL - ORTOPEDIA E REUMATOLOGIA",
+            "PROCESSO DE TERAPIA OCUPACIONAL NA ATENÇÃO PRIMÁRIA À SAÚDE",
+            "ANÁLISE ERGONÔMICA DO TRABALHO (PSICOSSOCIAL)",
+            "Tecnologia Assistiva​",
+            "Teorias e Modelos de Prática",
+            "EXTENSÃO - Estratégias Terapêuticas para Jovens com TEA",
+            "Estágio Supervisionado em assitência social, comunitária e atenção básica"
+          ]
+        },
+        {
+          "name": "Assistência terapêutica do Adulto de Meia Idade",
+          "knowledge": [
+            "Práticas Integrativas e Complementares​",
+            "MÉTODOS, ABORDAGENS E PROCEDIMENTOS EM TERAPIA OCUPACIONAL (CONDIÇÕES CLÍNICAS E CIRÚRGICAS)",
+            "ANÁLISE DA ATIVIDADE HUMANA NAS OCUPAÇÕES",
+            "PROCESSO DE TERAPIA OCUPACIONAL EM SAÚDE FUNCIONAL - NEUROLOGIA",
+            "Projeto de conclusão de curso",
+            "Processo de saúde Ocupacional Aplicada à Saúde Mental",
+            "EXTENSÃO - Guia Prático de Tecnologias Assistivas",
+            "Estágio em terapia ocupacional em saúde funcional"
+          ]
+        },
+        {
+          "name": "Terapia Ocupacional no idoso:",
+          "knowledge": [
+            "PROCESSO DE TERAPIA OCUPACIONAL EM SAÚDE DO TRABALHADOR (PSICOLOGIA SOCIAL E DO TRABALHO)",
+            "TERAPIA OCUPACIONAL E A SAUDE DA PESSOA COM DEFICIENCIA",
+            "TERAPIA OCUPACIONAL NOS CONTEXTOS HOSPITALARES (CUIDADOS PALIATIVOS, NEONATOLOGIA, TECNOLOGIA ASSISTIVA)",
+            "TERAPIA OCUPACIONAL NA ATENÇÃO AO IDOSO (GERONTOLOGIA)",
+            "Trabalho de conclusão de curso",
+            "TERAPIA OCUPACIONAL NOS CONTEXTOS SOCIAIS",
+            "Estágio Supervisionado no contexto hospitalar e do idoso"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ADM",
+      "source_sheets": [
+        "ADM"
+      ],
+      "modules": []
+    },
+    {
+      "name": "Contábeis",
+      "source_sheets": [
+        "Ciências Contábeis"
+      ],
+      "modules": []
+    }
+  ]
+}

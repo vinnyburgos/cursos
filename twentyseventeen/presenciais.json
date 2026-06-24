@@ -1,0 +1,824 @@
+{
+  "spreadsheet_id": "1LdLvAw9yI3b4lNjV4b7NF8xFza3RjrQ6I6DZBQeBaFs",
+  "source_url": "https://docs.google.com/spreadsheets/d/1LdLvAw9yI3b4lNjV4b7NF8xFza3RjrQ6I6DZBQeBaFs/edit?gid=1938792607#gid=1938792607",
+  "exported_at": "2026-06-10T15:09:53.499404+00:00",
+  "course_count": 6,
+  "courses": [
+    {
+      "name": "Administração",
+      "source_sheets": [
+        "ADM"
+      ],
+      "modules": [
+        {
+          "name": "Empreendedorismo e Sustentabilidade",
+          "knowledge": [
+            "Integração do Empreendedorismo e Sustentabilidade I",
+            "Integração do Empreendedorismo e Sustentabilidade II",
+            "Projeto do Empreendedorismo e Sustentabilidade",
+            "Empreendedorismo, criatividade e inovação",
+            "Sustentabilidade e responsabilidade social nas empresas",
+            "Matemática e Contabilidade",
+            "Legislação Trabalhista e Previdenciária"
+          ],
+          "code": "PAD21101"
+        },
+        {
+          "name": "Ambiente Corporativo e Comunicação",
+          "knowledge": [
+            "Integração do Ambiente Corporativo e Comunicação I",
+            "Integração do Ambiente Corporativo e Comunicação II",
+            "Projeto do Ambiente Corporativo e Comunicação",
+            "Teorias e Modelos Organizacionais",
+            "Liderança, Vendas e Negociação",
+            "Leitura e produção de textos",
+            "Comunicações interpessoais ou intergrupais e suas técnicas",
+            "Gestão Contemporânea",
+            "Estudos Socioantropológicos"
+          ],
+          "code": "PAD21102"
+        },
+        {
+          "name": "Finanças Empresariais e Cenários Econômicos",
+          "knowledge": [
+            "Integração das Finanças Empresariais e Cenários Econômicos I",
+            "Integração das Finanças Empresariais e Cenários Econômicos II",
+            "Projeto das Finanças Empresariais e Cenários Econômicos",
+            "Cenários Micro e Macro Econômicos",
+            "Demonstrações Contábeis",
+            "Gestão Financeira",
+            "Operações com mercadorias",
+            "Métodos Quantitativos"
+          ],
+          "code": "PAD21103"
+        },
+        {
+          "name": "Planejamento Estratégico e Marketing Experience",
+          "knowledge": [
+            "Integração do Planejamento Estratégico e Marketing Experience I",
+            "Integração do Planejamento Estratégico e Marketing Experience II",
+            "Projeto do Planejamento Estratégico e Marketing Experience",
+            "Estratégia e tipos de Planejamento",
+            "Gestão Mercadológica",
+            "Contabilidade de Custos",
+            "Brand experience, redes sociais e meios digitais",
+            "Metodologia do Trabalho Acadêmico e Científico",
+            "Filosofia"
+          ],
+          "code": "PAD21104"
+        },
+        {
+          "name": "Pessoas, Valores e Cultura Organizacional",
+          "knowledge": [
+            "Integração de Pessoas, Valores e Cultura Organizacional I",
+            "Integração de Pessoas, Valores e Cultura Organizacional II",
+            "Projeto de Pessoas, Valores e Cultura Organizacional",
+            "Gestão de Pessoas",
+            "Processos de Recrutamento, Seleção e Treinamento",
+            "Cultura Clima e Comportamento Organizacional",
+            "Departamento de Pessoal e Avaliação de",
+            "Desempenho",
+            "Ética e Responsabilidade Social"
+          ],
+          "code": "PAD21105"
+        },
+        {
+          "name": "Produção, Logística e Supply Chain Management",
+          "knowledge": [
+            "Integração da Produção, Logística e Supply Chain Management I",
+            "Integração da Produção, Logística e Supply Chain Management II",
+            "Projeto da Produção, Logística e Supply Chain Management",
+            "Administração da Produção",
+            "Administração de Materiais",
+            "Logística",
+            "Gestão da Cadeia de Suprimentos",
+            "Práticas em Gestão da Produção"
+          ],
+          "code": "PAD21106"
+        },
+        {
+          "name": "Tecnologias e Sistemas de Informação",
+          "knowledge": [
+            "Integração de Tecnologias e Sistemas de Informação I",
+            "Integração de Tecnologias e Sistemas de Informação II",
+            "Projeto de Tecnologias e Sistemas de Informação",
+            "Tecnologias da Informação e Comunicação",
+            "Tipos e Papel dos Sistemas de Informação na composição do planejamento estratégico, tático e operacional",
+            "E-commerce e novos modelos de negócios online",
+            "Aplicativos, plataformas virtuais e em nuvem",
+            "Práticas em Gestão da Informação"
+          ],
+          "code": "PAD21107"
+        },
+        {
+          "name": "Empresa, Gestão e Inovação",
+          "knowledge": [
+            "Integração da Empresa, Gestão e Inovação I",
+            "Integração da Empresa, Gestão e Inovação II",
+            "Projeto da Empresa, Gestão e Inovação",
+            "Plano de Negócios",
+            "Gestão da Inovação",
+            "Jogos de Negócios",
+            "Governança Corporativa"
+          ],
+          "code": "PCO21108"
+        }
+      ],
+      "sheet_gid": "1938792607"
+    },
+    {
+      "name": "Ciências Contábeis",
+      "source_sheets": [
+        "Contábeis",
+        "Ciências Contábeis",
+        "Ciências Contábeis Estrutura Curricular PRESENCIAL"
+      ],
+      "modules": [
+        {
+          "name": "Empreendedorismo e Sustentabilidade",
+          "knowledge": [
+            "Integração do Empreendedorismo e Sustentabilidade I",
+            "Integração do Empreendedorismo e Sustentabilidade II",
+            "Projeto do Empreendedorismo e Sustentabilidade",
+            "Empreendedorismo, criatividade e inovação",
+            "Sustentabilidade e responsabilidade social nas empresas",
+            "Matemática e Contabilidade",
+            "Legislação Trabalhista e Previdenciária"
+          ],
+          "code": "PAD21101"
+        },
+        {
+          "name": "Ambiente Corporativo e Comunicação",
+          "knowledge": [
+            "Integração do Ambiente Corporativo e Comunicação I",
+            "Integração do Ambiente Corporativo e Comunicação II",
+            "Projeto do Ambiente Corporativo e Comunicação",
+            "Teorias e Modelos Organizacionais",
+            "Liderança, Vendas e Negociação",
+            "Leitura e produção de textos",
+            "Comunicações interpessoais ou intergrupais e suas técnicas",
+            "Gestão Contemporânea",
+            "Estudos Socioantropológicos"
+          ],
+          "code": "PAD21102"
+        },
+        {
+          "name": "Finanças Empresariais e Cenários Econômicos",
+          "knowledge": [
+            "Integração das Finanças Empresariais e Cenários Econômicos I",
+            "Integração das Finanças Empresariais e Cenários Econômicos II",
+            "Projeto das Finanças Empresariais e Cenários Econômicos",
+            "Cenários Micro e Macro Econômicos",
+            "Demonstrações Contábeis",
+            "Gestão Financeira",
+            "Operações com mercadorias",
+            "Métodos Quantitativos"
+          ],
+          "code": "PAD21103"
+        },
+        {
+          "name": "Planejamento Estratégico e Marketing Experience",
+          "knowledge": [
+            "Integração do Planejamento Estratégico e Marketing Experience I",
+            "Integração do Planejamento Estratégico e Marketing Experience II",
+            "Projeto do Planejamento Estratégico e Marketing Experience",
+            "Estratégia e tipos de Planejamento",
+            "Gestão Mercadológica",
+            "Contabilidade de Custos",
+            "Brand experience, redes sociais e meios digitais",
+            "Metodologia do Trabalho Acadêmico e Científico",
+            "Filosofia"
+          ],
+          "code": "PAD21104"
+        },
+        {
+          "name": "V - Contabilidade Societária",
+          "knowledge": [
+            "Integração de Pessoas, Valores e Cultura Organizacional I",
+            "Integração de Pessoas, Valores e Cultura Organizacional II",
+            "Projeto de Pessoas, Valores e Cultura Organizacional",
+            "Contabilidade Societária",
+            "Práticas Laboratoriais",
+            "Contabilidade Gerencial",
+            "Legislação Empresarial e Tributária",
+            "Ética e Responsabilidade Social"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VI - Contabilidade das Companhias de Grande Porte",
+          "knowledge": [
+            "Integração da Produção, Logística e Supply Chain Management I",
+            "Integração da Produção, Logística e Supply Chain Management II",
+            "Projeto da Produção, Logística e Supply Chain Management",
+            "Padrão Internacional de Contabilidade",
+            "Tributos",
+            "Mercado de Capitais",
+            "Controladoria"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VII -  Auditoria e Planejamento Tributário",
+          "knowledge": [
+            "Integração de Tecnologias e Sistemas de Informação I",
+            "Integração de Tecnologias e Sistemas de Informação II",
+            "Projeto de Tecnologias e Sistemas de Informação",
+            "Auditoria",
+            "Tributos e SPED",
+            "Contabilidade das PMEs",
+            "Ética e Responsabilidade Social"
+          ],
+          "code": ""
+        },
+        {
+          "name": "8 - Perícia, Setor Público e Terceiro Setor",
+          "knowledge": [
+            "Integração da Empresa, Gestão e Inovação I",
+            "Integração da Empresa, Gestão e Inovação II",
+            "Projeto da Empresa, Gestão e Inovação",
+            "Setor Público",
+            "Terceiro Setor",
+            "Perícia",
+            "Noções de Atuária"
+          ],
+          "code": ""
+        }
+      ],
+      "slug": "ciencias-contabeis",
+      "sheet_gid": "1618005607"
+    },
+    {
+      "name": "Odontologia",
+      "source_sheets": [
+        "Odonto",
+        "ODONTOLOGIA"
+      ],
+      "modules": [
+        {
+          "name": "I - CIÊNCIAS DA SAÚDE E A FORMAÇÃO DO CIRURGIÃO-DENTISTA NA SOCIEDADE",
+          "knowledge": [
+            "Bases Celular, Molecular e Bioquímica dos Sistemas Biológicos",
+            "Morfofisiologia dos Tecidos Humanos",
+            "Formação do Cirurgião-Dentista",
+            "Sistema Único de Saúde (SUS)",
+            "Universidade – Ensino, Pesquisa e Extensão e o Conhecimento Científico",
+            "Cidadania e Responsabilidade Socioambiental",
+            "Extensão I"
+          ],
+          "code": ""
+        },
+        {
+          "name": "II - MECANISMOS MORFOFISIOLÓGICOS DA ODONTOLOGIA",
+          "knowledge": [
+            "Mecanismos de Agressão e Defesa Orgânica",
+            "Anatomia Orofacial",
+            "Morfofisiologia dos Sistemas Orgânicos",
+            "Anatomia e Escultura Dentárias",
+            "Extensão II"
+          ],
+          "code": ""
+        },
+        {
+          "name": "III - DIAGNÓSTICO E SAÚDE COLETIVA",
+          "knowledge": [
+            "Bases e Técnicas Diagnósticas em clínica Odontológica",
+            "Saúde Coletiva e da Família",
+            "Bases Terapêuticas da Clínica Odontológica",
+            "Clínica de Promoção de Saúde – Saúde Coletiva e da Família",
+            "Estágio Supervisionado I - Estratégia Saúde da Família (ESF)",
+            "Extensão III"
+          ],
+          "code": ""
+        },
+        {
+          "name": "IV - ATENÇÃO BÁSICA À SAÚDE BUCAL E PRÁTICAS ODONTOLÓGICAS",
+          "knowledge": [
+            "Estudos Socioantropológicos",
+            "Gestão e Orientação Profissionais",
+            "Laboratório de Habilidades Básicas da Reabilitação Oral",
+            "Laboratório de Habilidades em Prática Básica - Pré-Clínica",
+            "Libras",
+            "Estágio Supervisionado II - Atenção Primária à Saúde (APS)",
+            "Extensão IV"
+          ],
+          "code": ""
+        },
+        {
+          "name": "V - ATENÇÃO ESPECÍFICA EM SAÚDE BUCAL E PROCEDIMENTOS DE BAIXA COMPLEXIDADE",
+          "knowledge": [
+            "Clínica de Diagnóstico e Referência",
+            "Clínica Integrada I - Prática Básica",
+            "Clínica Integrada II - Bases da Reabilitação Oral",
+            "Propedêutica e Clínica de Cirurgia Oral",
+            "Estágio Supervisionado III - Procedimentos de Baixa Complexidade",
+            "Extensão V"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VI - REABILITAÇÃO ORAL E PROCEDIMENTOS DE MÉDIA COMPLEXIDADE",
+          "knowledge": [
+            "Clínica de Reabilitação Oral - Prótese Fixa",
+            "Prática Clínica em Cirurgia",
+            "Oclusão e disfunções temporo mandibulares",
+            "Estágio Supervisionado IV - Procedimentos de Média Complexidade",
+            "Extensão VI"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VII - REABILITAÇÃO ORAL E PROCEDIMENTOS PREVENTIVOS",
+          "knowledge": [
+            "Clínica Integrada III- Reabilitação Oral",
+            "Clínica de Ortodontia - Cuidados Preventivos e Curativos",
+            "Clínica de Odontopediatria - Cuidados Preventivos e Curativos",
+            "Estágio Supervisionado V – Adultos e Idosos (Procedimentos de Média e Alta Complexidade)",
+            "Extensão VII"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VIII - REABILITAÇÃO ORAL E ATENÇÃO AOS PACIENTES ESPECIAIS",
+          "knowledge": [
+            "Clínica Integrada IV-Odontopediatria e Ortodontia - Cuidad Prev, Int e Curativos",
+            "Cuidados Clínicos Aos Pacientes com Necessidades Especiais",
+            "Estágio Supervisionado VI – Multiprofissional/Hospitalar",
+            "Extensão VIII"
+          ],
+          "code": ""
+        },
+        {
+          "name": "IX - REABILITAÇÃO ORAL E ATENÇÃO À CRIAÇÃO E ADULTO/IDOSO",
+          "knowledge": [
+            "TCC",
+            "Clínica Integrada V- Reabilitação Oral",
+            "Estágio Supervisionado VII – Adultos e Idosos (Procedimentos de Alta Complexidade)",
+            "Estágio Supervisionado VIII – Crianças e Adolescentes"
+          ],
+          "code": ""
+        },
+        {
+          "name": "I - CIÊNCIAS DA SAÚDE E A FORMAÇÃO DO CIRURGIÃO-DENTISTA NA SOCIEDADE",
+          "knowledge": [
+            "Bases Celular, Molecular e Bioquímica dos Sistemas Biológicos",
+            "Morfofisiologia dos Tecidos Humanos",
+            "Formação do Cirurgião-Dentista",
+            "Sistema Único de Saúde (SUS)",
+            "Universidade – Ensino, Pesquisa e Extensão e o Conhecimento Científico",
+            "Estudos Socioantropológicos",
+            "Cidadania e Responsabilidade Socioambiental",
+            "Extensão I"
+          ],
+          "code": ""
+        },
+        {
+          "name": "II - MECANISMOS MORFOFISIOLÓGICOS DA ODONTOLOGIA",
+          "knowledge": [
+            "Gestão e Orientação Profissionais",
+            "Mecanismos de Agressão e Defesa Orgânica",
+            "Anatomia Orofacial",
+            "Morfofisiologia dos Sistemas Orgânicos",
+            "Anatomia e Escultura Dentárias",
+            "Extensão II"
+          ],
+          "code": ""
+        },
+        {
+          "name": "III - DIAGNÓSTICO E SAÚDE COLETIVA",
+          "knowledge": [
+            "Bases e Técnicas Diagnósticas em Clínica Odontológica",
+            "Saúde Coletiva e da Família",
+            "Bases Terapêuticas da Clínica Odontológica",
+            "Clínica de Promoção de Saúde – Saúde Coletiva e da Família",
+            "Estágio Supervisionado I - Estratégia Saúde da Família (ESF)",
+            "Extensão III"
+          ],
+          "code": ""
+        },
+        {
+          "name": "IV - ATENÇÃO BÁSICA À SAÚDE BUCAL E PRÁTICAS ODONTOLÓGICAS",
+          "knowledge": [
+            "Laboratório de Habilidades Básicas da Reabilitação Oral",
+            "Laboratório de Habilidades em Prática Básica - Pré-Clínica",
+            "Estágio Supervisionado II - Atenção Primária à Saúde (APS)",
+            "Libras",
+            "Extensão IV"
+          ],
+          "code": ""
+        },
+        {
+          "name": "V - ATENÇÃO ESPECÍFICA EM SAÚDE BUCAL E PROCEDIMENTOS DE BAIXA COMPLEXIDADE",
+          "knowledge": [
+            "Clínica Integrada I - Prática Básica",
+            "Clínica Integrada II - Bases da Reabilitação Oral",
+            "Propedêutica e  Clínica de Cirurgia Oral",
+            "Clínica de Diagnóstico e Referência",
+            "Estágio Supervisionado III - Procedimentos de Baixa Complexidade",
+            "Extensão V"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VI - REABILITAÇÃO ORAL E PROCEDIMENTOS DE MÉDIA COMPLEXIDADE",
+          "knowledge": [
+            "Clínica de Reabilitação Oral - Prótese Fixa",
+            "Prática Clínica em Cirurgia",
+            "Oclusão e disfunções temporo mandibulares",
+            "Estágio Supervisionado IV - Procedimentos de Média Complexidade",
+            "Extensão VI"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VII - REABILITAÇÃO ORAL E PROCEDIMENTOS PREVENTIVOS",
+          "knowledge": [
+            "Clínica de Ortodontia - Cuidados Preventivos e Curativos",
+            "Clínica de Odontopediatria - Cuidados Preventivos e Curativos",
+            "Estágio Supervisionado V – Adultos e Idosos (Procedimentos de Média e Alta Complexidade)",
+            "Extensão VII"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VIII - REABILITAÇÃO ORAL E ATENÇÃO ÀS CRIANÇAS E ADOLESCENTES",
+          "knowledge": [
+            "Clínica Integrada III- Reabilitação Oral",
+            "Clínica Integrada IV-Odontopediatria e Ortodontia - Cuidad Prev, Int e Curativos",
+            "Estágio Supervisionado VI – Crianças e Adolescentes",
+            "Extensão VIII"
+          ],
+          "code": ""
+        },
+        {
+          "name": "IX - REABILITAÇÃO ORAL E ATENÇÃO AO PACIENTE COM NECESSIDADES ESPECIAIS",
+          "knowledge": [
+            "Cuidados Clínicos aos Pacientes com Necessidades Especiais",
+            "Estágio Supervisionado VII – Multiprofissional/Hospitalar"
+          ],
+          "code": ""
+        },
+        {
+          "name": "X - REABILITAÇÃO ORAL E ATENÇÃO AO PACIENTE E ADULTO/IDOSO",
+          "knowledge": [
+            "TCC",
+            "Clínica Integrada V - Reabilitação Oral",
+            "Estágio Supervisionado VIII – Adultos e Idosos (Procedimentos de Alta Complexidade)"
+          ],
+          "code": ""
+        }
+      ],
+      "sheet_gid": "1208295630"
+    },
+    {
+      "name": "Terapia Ocupacional",
+      "source_sheets": [
+        "TO"
+      ],
+      "modules": [
+        {
+          "name": "HUMANIZAÇÃO E SAÚDE",
+          "knowledge": [
+            "Bases filosóficas e antropológicas em saúde",
+            "Cidadania e responsabilidade social",
+            "Equipe multiprofissional e humanização: cultura, gênero, etnia e vulnerabilidade",
+            "Psicologia em saúde",
+            "Políticas de Saúde com ênfase no SUS",
+            "Legislação, bioética e ética profissional",
+            "EXTENSÃO - Ambientação da extensão na saúde"
+          ],
+          "code": ""
+        },
+        {
+          "name": "ORIGEM DA VIDA",
+          "knowledge": [
+            "Biologia celular e molecular",
+            "Histologia e Embriologia",
+            "Genética Básica",
+            "Anatomia do sistema locomotor",
+            "Leitura e Produção de Textos",
+            "EXTENSÃO -Construindo Conhecimento com Maquetes"
+          ],
+          "code": ""
+        },
+        {
+          "name": "SAÚDE E HOMEOSTASE",
+          "knowledge": [
+            "Bioquímica",
+            "Biofísica",
+            "Anatomia dos sistemas",
+            "Fisiologia Humana",
+            "Metodologia do trabalho acadêmico e científico",
+            "EXTENSÃO -Criatividade e Aprendizado com Jogos Educativos"
+          ],
+          "code": ""
+        },
+        {
+          "name": "MANEJO CLÍNICO E CIÊNCIA DO MOVIENTO",
+          "knowledge": [
+            "Fisiopatologia",
+            "Bases Farmacológicas",
+            "Avaliação e Intervenção Terapêutica",
+            "Suporte Básico de Vida",
+            "Interpretação de Sinais Biomédicos",
+            "Análise de Atividades e Ocupações",
+            "Cinesiologia",
+            "Anatomia Palpatória",
+            "NEUROCIÊNCIAS PARA TERAPIA OCUPACIONAL",
+            "Órtese e Prótese",
+            "EXTENSÃO -Saúde e Funcionalidade na Terceira Idade"
+          ],
+          "code": ""
+        },
+        {
+          "name": "Terapia Ocupacional na Infância e Adolescência:",
+          "knowledge": [
+            "Atividade e Desempenho Ocupacional na infância",
+            "DESENVOLVIMENTO INFANTIL - NEUROLOGIA",
+            "​PROCESSO DE TERAPIA OCUPACIONAL NAS ALTERAÇÕES DE\nDESENVOLVIMENTO E CONTEXTOS ESCOLARES",
+            "PLANEJAMENTO E GESTÃO EM TERAPIA OCUPACIONAL",
+            "PSICOPATOLOGIA DOS TRANSTORNOS MENTAIS E DO COMPORTAMENTO",
+            "ATIVIDADES E RECURSOS TERAPEUTICOS TECNOLÓGICOS",
+            "EXTENSÃO - Análise e Educação Biomecânica",
+            "Estágio Supervisionado na saúde da criança, neonato e adolescente"
+          ],
+          "code": ""
+        },
+        {
+          "name": "Terapia Ocupacional no Adulto jovem:",
+          "knowledge": [
+            "ATIVIDADES DE VIDA DIÁRIA E ATIVIDADES INSTRUMENTAIS DE VIDA DIÁRIA",
+            "PROCESSO DE TERAPIA OCUPACIONAL EM SAÚDE FUNCIONAL - ORTOPEDIA E REUMATOLOGIA",
+            "PROCESSO DE TERAPIA OCUPACIONAL NA ATENÇÃO PRIMÁRIA À SAÚDE",
+            "ANÁLISE ERGONÔMICA DO TRABALHO (PSICOSSOCIAL)",
+            "Tecnologia Assistiva​",
+            "Teorias e Modelos de Prática",
+            "EXTENSÃO - Estratégias Terapêuticas para Jovens com TEA",
+            "Estágio Supervisionado em assitência social, comunitária e atenção básica"
+          ],
+          "code": ""
+        },
+        {
+          "name": "Assistência terapêutica do Adulto de Meia Idade",
+          "knowledge": [
+            "Práticas Integrativas e Complementares​",
+            "MÉTODOS, ABORDAGENS E PROCEDIMENTOS EM TERAPIA OCUPACIONAL (CONDIÇÕES CLÍNICAS E CIRÚRGICAS)",
+            "ANÁLISE DA ATIVIDADE HUMANA NAS OCUPAÇÕES",
+            "PROCESSO DE TERAPIA OCUPACIONAL EM SAÚDE FUNCIONAL - NEUROLOGIA",
+            "Projeto de conclusão de curso",
+            "Processo de saúde Ocupacional Aplicada à Saúde Mental",
+            "EXTENSÃO - Guia Prático de Tecnologias Assistivas",
+            "Estágio em terapia ocupacional em saúde funcional"
+          ],
+          "code": ""
+        },
+        {
+          "name": "Terapia Ocupacional no idoso:",
+          "knowledge": [
+            "PROCESSO DE TERAPIA OCUPACIONAL EM SAÚDE DO TRABALHADOR (PSICOLOGIA SOCIAL E DO TRABALHO)",
+            "TERAPIA OCUPACIONAL E A SAUDE DA PESSOA COM DEFICIENCIA",
+            "TERAPIA OCUPACIONAL NOS CONTEXTOS HOSPITALARES (CUIDADOS PALIATIVOS, NEONATOLOGIA, TECNOLOGIA ASSISTIVA)",
+            "TERAPIA OCUPACIONAL NA ATENÇÃO AO IDOSO (GERONTOLOGIA)",
+            "Trabalho de conclusão de curso",
+            "TERAPIA OCUPACIONAL NOS CONTEXTOS SOCIAIS",
+            "Estágio Supervisionado no contexto hospitalar e do idoso"
+          ],
+          "code": ""
+        }
+      ],
+      "sheet_gid": "177101152"
+    },
+    {
+      "name": "Medicina Veterinária",
+      "source_sheets": [
+        "Med Vet"
+      ],
+      "modules": [
+        {
+          "name": "I - Fundamentos da Biologia e Morfologia Veterinária | BMV0101",
+          "knowledge": [
+            "Anatomia Veterinária Estrutural",
+            "Citologia e Histologia Básica",
+            "Embriologia Veterinária",
+            "Genética Veterinária",
+            "Ética e Bem-estar Animal",
+            "Metodologia de Pesquisa",
+            "Ética, Bem-Estar e o Papel do Médico Veterinário na Sociedade (Extensão )"
+          ],
+          "code": ""
+        },
+        {
+          "name": "II - Bases Morfofuncionais e Imunobiológicas na Saúde Animal | BMV0201",
+          "knowledge": [
+            "Anatomia dos Sistemas Animais",
+            "Histologia Aplicada",
+            "Imunologia Veterinária",
+            "Bioquímica Veterinária",
+            "Da Molécula ao Movimento: Desvendando a Saúde Animal (Extensão)"
+          ],
+          "code": ""
+        },
+        {
+          "name": "III - Homeostase e Agentes Infecciosos na Medicina Veterinária| BMV0301",
+          "knowledge": [
+            "Fisiologia Veterinária",
+            "Microbiologia Veterinária",
+            "Parasitologia Veterinária",
+            "Farmacologia Veterinária",
+            "Ciência Animal na Escola: Saúde, Microorganismos e Parasitas (Extensão)"
+          ],
+          "code": ""
+        },
+        {
+          "name": "IV - Nutrição , Saúde e Produção Animal Sustentável|BMV0401",
+          "knowledge": [
+            "Sistemas de Produção Animal: Monogástricos",
+            "Aquicultura",
+            "Melhoramento Animal",
+            "Forragicultura e Nutrição Animal",
+            "Extensão Rural e Desenvolvimento Social",
+            "Sustentabilidade Econômica e Ambiental na Produção Animal",
+            "Desenvolvimento e Difusão de Tecnologias para a Sustentabilidade dos Sistemas de Produção Animal (Extensão)"
+          ],
+          "code": ""
+        },
+        {
+          "name": "V - Cadeia Produtiva  e Tecnologia de Produtos de Origem Animal  | BMV0501",
+          "knowledge": [
+            "Sistemas de Produção de Ruminantes",
+            "Tecnologia e Inspeção de Produtos de Origem Animal",
+            "Controle Microbiológico, Fisico e Químico de Produtos de Origem Animal",
+            "Epidemiologia Veterinária",
+            "Bioterismo",
+            "Bioestatística",
+            "Do Campo à Mesa: Segurança e Qualidade dos Alimentos de Origem Animal (Extensão)"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VI - Enfermidades em Animais e Diagnóstico Clínico e Laboratorial | BMV0601",
+          "knowledge": [
+            "Anatomia Patológica Veterinária",
+            "Doenças Intecciosas Veterinárias",
+            "Doenças Parasitárias Veterinárias",
+            "Introdução a Semiologia Veterinária",
+            "Patologia Clínica Veterinária",
+            "Saúde Única: Conscientização e Prevenção de Zoonoses (Extensão)"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VII - Condutas Clínicas em Animais e Saúde Única | BMV0701",
+          "knowledge": [
+            "Clínica de Animais de Companhia",
+            "Clínica de Animais de Produção",
+            "Clínica de Animais Selvagens",
+            "Medicina Veterinária Integrativa",
+            "Saúde do Coletivo",
+            "Medicina Veterinária Preventiva e Saude Pública",
+            "Gestão, Empreendedorismo e Inovação na Medicina Veterinária",
+            "Diagnóstico e Cuidados Clínicos em Medicina Veterinária (Extensão)"
+          ],
+          "code": ""
+        },
+        {
+          "name": "VIII - Condutas Reprodutivas e Cirúrgicas em Animais | BMV0801",
+          "knowledge": [
+            "Anestesiologia Veterinária e Técnicas Cirúrgicas",
+            "Patologia Cirúrgica de Animais de Companhia",
+            "Patologia Cirúrgica de Animais de Produção",
+            "Diagnóstico por Imagem Aplicado a Medicina Veterinária",
+            "Fisiopatologia e Biotécnicas da Reprodução Animal",
+            "Medicina Veterinária na Comunidade: Cuidado, Saúde e Bem-Estar (Extensão)"
+          ],
+          "code": ""
+        },
+        {
+          "name": "IX -  Internato em Clínica, Produção Animal e Saúde Única | BMV0901",
+          "knowledge": [
+            "Projeto de Trabalho de Conclusão de Curso",
+            "Estágio Supervisionado em Medicina Veterinária I (Estágio Interno)"
+          ],
+          "code": ""
+        },
+        {
+          "name": "X -  Consolidação da Formação em Medicina Veterinária | BMV1001",
+          "knowledge": [
+            "Trabalho de Conclusão de Curso",
+            "Estágio Supervisionado em Medicina Veterinária II (Estágio Externo)"
+          ],
+          "code": ""
+        }
+      ],
+      "sheet_gid": "241067442"
+    },
+    {
+      "name": "Fonoaudiologia",
+      "source_sheets": [
+        "Fono"
+      ],
+      "modules": [
+        {
+          "name": "ORIGEM DA VIDA",
+          "knowledge": [
+            "Biologia celular e molecular",
+            "Histologia e Embriologia",
+            "Genética Básica",
+            "Anatomia do sistema locomotor",
+            "Leitura e Produção de Textos",
+            "EXTENSÃO I"
+          ],
+          "code": ""
+        },
+        {
+          "name": "SAÚDE E HOMEOSTASE",
+          "knowledge": [
+            "Bioquímica",
+            "Biofísica",
+            "Anatomia dos sistemas",
+            "Fisiologia Humana",
+            "Metodologia do trabalho acadêmico e científico",
+            "EXTENSÃO II"
+          ],
+          "code": ""
+        },
+        {
+          "name": "CIÊNCIAS SOCIAIS E HUMANAS E BASES ESTRUTURANTES DA FONOAUDIOLOGIA",
+          "knowledge": [
+            "Bases Estruturantes da Fonoaudiologia",
+            "Anatomia de cabeça e pescoço",
+            "Psicologia Geral e do Desenvolvimento",
+            "Ética e Fonoaudiologia",
+            "Políticas de Saúde com ênfase no SUS",
+            "EXTENSÃO III"
+          ],
+          "code": ""
+        },
+        {
+          "name": "AVALIAÇÃO E INTERVENÇÃO FONOAUDIOLÓGICA EM VOZ E MOTRICIDADE OROFACIAL",
+          "knowledge": [
+            "Alterações e Transtornos na Motricidade Orofacial e Voz",
+            "Fononcologia - Avaliação e intervenção de Motricidade Orofacial e Voz",
+            "Aprimoramento da Comunicação Oral",
+            "Voz Artística",
+            "Fonoaudiologia Forense e Inteligência Artificial (IA)",
+            "Estágio supervionado em Voz e Motricidade Orofacial",
+            "EXTENSÃO IV"
+          ],
+          "code": ""
+        },
+        {
+          "name": "AVALIAÇÃO E INTERVENÇÃO FONOAUDIOLÓGICA EM DISFAGIA E FONOAUDIOLOGIA HOSPITALAR",
+          "knowledge": [
+            "Disfagias Mecânicas",
+            "Disfagias Neurogênicas",
+            "Fonoaudiologia em Neonatologia",
+            "Fonoaudiologia Gerontológica",
+            "Fonoaudiologia Hospitalar",
+            "Estágio supervisionado em Disfagia e Fonoaudiologia Hospitalar",
+            "EXTENSÃO V"
+          ],
+          "code": ""
+        },
+        {
+          "name": "AVALIAÇÃO E INTERVENÇÃO FONOAUDIOLÓGICA EM LINGUAGEM",
+          "knowledge": [
+            "Linguagem na Neuropediatria",
+            "Linguagem em múltiplas abordagens no TEA",
+            "Psicomotricidade",
+            "Alterações e Transtornos da linguagem escrita",
+            "Transtornos de linguagem adquiridos no adulto e no idoso",
+            "Fluência: avaliação e tratamento",
+            "Estágio supervisionado em Linguagem",
+            "EXTENSÃO VI"
+          ],
+          "code": ""
+        },
+        {
+          "name": "AVALIAÇÃO E INTERVENÇÃO FONOAUDIOLÓGICA EM AUDIOLOGIA",
+          "knowledge": [
+            "Audiologia Clínica",
+            "Audiologia Infantil",
+            "Audiologia Ocupacional",
+            "Prótese Auditiva - Seleção e Adaptação de AASI",
+            "Iniciação e Orientação TCC",
+            "Estágio supervionado em Audiologia"
+          ],
+          "code": ""
+        },
+        {
+          "name": "FONOAUDIOLOGIA NA SAÚDE COLETIVA, ESTÁGIO e TCC",
+          "knowledge": [
+            "Saúde Coletiva",
+            "Bioestatístiva e Epidemiologia",
+            "Estágio supervisionado em saúde Coletiva",
+            "Trabalho de Conclusão de Curso (TCC)",
+            "Estágio supervionado em Fonaudiologia Geral"
+          ],
+          "code": ""
+        }
+      ],
+      "sheet_gid": "388440885"
+    }
+  ]
+}

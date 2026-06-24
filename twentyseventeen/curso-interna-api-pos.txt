@@ -1,0 +1,161 @@
+Carregado - >Presencial,
+ANC,
+Análises Clínicas e Patológicas,
+Pós - Graduação {
+    "success" : true,
+    "data" : {
+        "resumo": {
+            "proxima-turma": "16/05/2026",
+            "carga-horaria": 360,
+            "duracao": 12,
+            "coordenadores": [
+                {
+                    "nome": "Prof. Ms. Darlan Souza",
+                    "funcao": "Coordenador"
+                }
+            ],
+            "campus": [
+                {
+                    "nome": "Campus Bonsucesso (Av. Paris)"
+                }
+            ]
+        },
+        "investimentos": [
+            {
+                "unidade": "Campus Bonsucesso (Av. Paris)",
+                "datainicio": "16/05/2026",
+                "valor": 299,
+                "valor_exaluno": 261.63,
+                "parcelas": 18,
+                "horario": "Sábados quinzenais das 8h às 17h",
+                "id": 9977
+            }, {
+                "unidade": "Campus Bonsucesso (Av. Paris)",
+                "datainicio": "16/05/2026",
+                "valor": 384.43,
+                "valor_exaluno": 336.38,
+                "parcelas": 14,
+                "horario": "Sábados quinzenais das 8h às 17h",
+                "id": 9977
+            }, {
+                "unidade": "Campus Bonsucesso (Av. Paris)",
+                "datainicio": "16/05/2026",
+                "valor": 448.5,
+                "valor_exaluno": 392.44,
+                "parcelas": 12,
+                "horario": "Sábados quinzenais das 8h às 17h",
+                "id": 9977
+            }, {
+                "unidade": "Campus Bonsucesso (Av. Paris)",
+                "datainicio": "16/05/2026",
+                "valor": 4843.8,
+                "valor_exaluno": 4238.33,
+                "parcelas": 1,
+                "horario": "Sábados quinzenais das 8h às 17h",
+                "id": 9977
+            }
+        ],
+        "estrutura": {
+            "tipo": "Modular",
+            "grupos": [
+                {
+                    "descricao": "Módulo 1",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Prática Baseada em Evidência "
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 2",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Parasitologia Clínica"
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 3",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Toxicologia e Meio Ambiente "
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 4",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Microbiologia e Virologia Aplicada à Sáude "
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 5",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Genética Forense"
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 6",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Anatomia Patológica"
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 7",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Biologia Molecular Aplicada ao Diagnóstico "
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 8",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Gestão de Laboratórios e Controle de Qualidade"
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 9",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Citopatologia Clínica e Oncológica"
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 10",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Bioquímica Clínica"
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 11",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Hematologia Clínica"
+                        }
+                    ]
+                }, {
+                    "descricao": "Módulo 12",
+                    "carga-horaria": 30,
+                    "disciplinas": [
+                        {
+                            "nome": "Diagnóstico por imagem e radioisótopos"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
